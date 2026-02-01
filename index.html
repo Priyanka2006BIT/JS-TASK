@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northview College | Excellence in Education</title>
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&family=Montserrat:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   
+    <nav class="navbar">
+        <div class="logo">Northview College</div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active" data-target="home">Home</a></li>
+            <li><a href="#" class="nav-item" data-target="events">Events</a></li>
+            <li><a href="#" class="nav-item" data-target="admissions">Admissions</a></li>
+            <li><a href="#" class="nav-item" data-target="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-icon">☰</div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main id="main-content">
+
+        <!-- 1. HOME PAGE -->
+        <section id="home" class="page-section active-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Shaping The Future <br><span>With Tradition & Innovation</span></h1>
+                <p class="hero-tagline">Join a legacy of excellence at Northview College.</p>
+                <button class="cta-button" onclick="navigateTo('events')">Explore Campus Events</button>
+            </div>
+        </section>
+
+        <!-- 2. EVENTS PAGE -->
+        <section id="events" class="page-section">
+            <div class="container">
+                <h2 class="section-title">Upcoming Events</h2>
+                <div class="events-grid" id="events-container">
+                    <!-- Events injected via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EVENT DETAILS PAGE (Hidden by default) -->
+        <section id="event-details" class="page-section">
+            <div class="container">
+                <button class="back-button" onclick="navigateTo('events')">← Back to Events</button>
+                <div class="details-card" id="details-content">
+                    <!-- Content injected via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ADMISSIONS PAGE -->
+        <section id="admissions" class="page-section">
+            <div class="container">
+                <h2 class="section-title">Admissions</h2>
+                <div class="admissions-layout">
+                    <div class="glass-card">
+                        <h3>Programs Offered</h3>
+                        <ul class="info-list">
+                            <li>Computer Science & AI</li>
+                            <li>Business Administration</li>
+                            <li>Fine Arts & Design</li>
+                            <li>Biomedical Sciences</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card">
+                        <h3>Process</h3>
+                        <p>1. Submit Online Application</p>
+                        <p>2. Upload Transcripts</p>
+                        <p>3. Interview Schedule</p>
+                        <p>4. Final Decision</p>
+                    </div>
+                    <div class="glass-card full-width">
+                        <h3>Scholarships & Eligibility</h3>
+                        <p>We offer merit-based scholarships covering up to 100% of tuition. Applicants must maintain a GPA of 3.5 or higher to be considered.</p>
+                        
+                        <!-- UPDATED: Added onclick event for the message -->
+                        <button class="cta-button small-btn" onclick="applyForAdmission()">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CONTACT PAGE -->
+        <section id="contact" class="page-section">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info glass-card">
+                        <h3>Get in Touch</h3>
+                        <p><strong>Address:</strong> 123 University Ave, Dark Cherry District, NC 90210</p>
+                        <p><strong>Email:</strong> admissions@northview.edu</p>
+                        <p><strong>Phone:</strong> +1 (555) 019-2834</p>
+                        
+                        <div class="social-links">
+                            <a href="#">LinkedIn</a>
+                            <a href="#">Twitter</a>
+                            <a href="#">Facebook</a>
+                            <a href="#">Instagram</a>
+                        </div>
+                    </div>
+                    <form class="contact-form glass-card">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="5" placeholder="Message"></textarea>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Northview College. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
